@@ -1,5 +1,5 @@
 ---
-name: portrait-character-redesign
+name: portrait-style
 description: Generate or edit photorealistic character portraits from a reference image while preserving identity, framing, background, and lighting, and redesigning only hair, accessories, jewelry, and visible clothing. Use for Chinese-language 古风、历史、架空、民国人物定妆照 requests and iterative styling revisions.
 ---
 

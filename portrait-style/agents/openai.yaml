@@ -1,0 +1,7 @@
+interface:
+  display_name: "人物造型重设计"
+  short_description: "保留参考人物身份与镜头，仅重设计发型、配饰及胸部以上服装"
+  default_prompt: "使用 $portrait-style 根据人物母版重新设计发型、配饰与服装，并保持人脸、构图、背景和光影不变。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,19 +1,19 @@
-# Portrait Character Redesign Skill
+# 人物造型重设计 Skill
 
 一个用于“保留人物母版身份与镜头条件，仅重设计发型、配饰和胸部以上穿搭”的 Codex 图像编辑技能。
 
 ## 安装
 
-将 `portrait-character-redesign` 目录复制到：
+将 `portrait-style` 目录复制到：
 
 ```text
-~/.codex/skills/portrait-character-redesign
+~/.codex/skills/portrait-style
 ```
 
 重新启动 Codex 后即可自动发现。也可以在请求中显式使用：
 
 ```text
-$portrait-character-redesign
+$portrait-style
 ```
 
 ## 适用范围
@@ -24,4 +24,4 @@ $portrait-character-redesign
 - 多参考图中人物、构图、发型与服装职责的拆分
 - 对发量、鬓角、饰品受力、服装比例与材质的质量检查
 
-技能入口见 [portrait-character-redesign/SKILL.md](portrait-character-redesign/SKILL.md)。
+技能入口见 [portrait-style/SKILL.md](portrait-style/SKILL.md)。
